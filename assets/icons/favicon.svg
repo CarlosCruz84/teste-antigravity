@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="cakeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7A8B8"/>
+      <stop offset="100%" stop-color="#E88295"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D06B"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#FFFBF7" stroke="#E88295" stroke-width="2.5"/>
+  <!-- Plate -->
+  <ellipse cx="32" cy="50" rx="20" ry="3.5" fill="url(#goldGrad)"/>
+  <!-- Bottom tier -->
+  <path d="M17 38 Q32 43 47 38 L47 48 Q32 53 17 48 Z" fill="url(#cakeGrad)"/>
+  <!-- Bottom tier frosting -->
+  <path d="M17 38 Q21 42 25 38 Q29 42 33 38 Q37 42 41 38 Q44 42 47 38" fill="none" stroke="#FFFBF7" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Top tier -->
+  <path d="M22 26 Q32 30 42 26 L42 36 Q32 40 22 36 Z" fill="#FCEEE9"/>
+  <!-- Frosting drip on top -->
+  <path d="M22 26 Q26 29 28 27 Q31 31 34 27 Q37 30 42 26" fill="none" stroke="url(#cakeGrad)" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Candle / Cherry on top -->
+  <path d="M32 17 Q34 13 32 11 Q30 13 32 17 Z" fill="url(#goldGrad)"/>
+  <circle cx="32" cy="20" r="3" fill="#E88295"/>
+  <!-- Sparkles -->
+  <path d="M46 16 L47 19 L50 20 L47 21 L46 24 L45 21 L42 20 L45 19 Z" fill="url(#goldGrad)"/>
+</svg>
